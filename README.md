@@ -3,7 +3,7 @@ Rust bindings to make WASM more tolerable.
 
 ## Unstable API
 Some crates use unstable `web_sys` APIs and you may need to set `--cfg=web_sys_unstable_apis` when compiling.
-For more information, see the [web-sys docs](https://rustwasm.github.io/wasm-bindgen/web-sys/unstable-apis.html).
+For more information, see the [web-sys docs](https://wasm-bindgen.github.io/wasm-bindgen/web-sys/unstable-apis.html).
 
 There's a few ways to set this depending on the environment:
 - [Cargo Config](./cargo/config.toml) via `rustflags`
